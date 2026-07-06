@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing / lint caches
+.pytest_cache/
+.ruff_cache/
+coverage.xml
+htmlcov/
+
+# Generated raw/processed data (reproducible via scripts, not source-controlled)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model binary is reproducible via `make train` -- not committed (can be large).
+# metrics.json, shap_summary.png, and assets/*.png ARE committed so the README
+# renders real results without requiring a training run first.
+models/*.joblib
+
+# MLflow local tracking store
+mlruns/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+
+.env
